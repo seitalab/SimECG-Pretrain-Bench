@@ -1,0 +1,27 @@
+SimECG-N synthetic data license
+
+Copyright (c) 2026 SynECG-Pub contributors
+
+The SimECG-N synthetic waveform files and their accompanying generation-setting
+snapshots released by this project are licensed under the Creative Commons
+Attribution 4.0 International license (CC BY 4.0).
+
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+This license applies only to the project's released SimECG-N synthetic data and
+associated generation-setting snapshots. It does not license PTB-XL, G12EC,
+CPSC2018, other third-party assets, or outputs of other generators. Source code
+is covered separately by LICENSE and THIRD_PARTY_NOTICES.md.
+
+Attribution information:
+- Dataset: SimECG-N
+- Attribution party: SynECG-Pub contributors
+- Data source: https://osf.io/wx72f/
+- Project: https://github.com/seitalab/SimECG-Pretrain-Bench
+- License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+When sharing the data or adaptations, provide appropriate credit, link to the
+license, and indicate any changes, as required by CC BY 4.0. Recommendations
+about research or clinical use in the Data Card are not additional license
+restrictions. No warranties are provided; see the legal code.

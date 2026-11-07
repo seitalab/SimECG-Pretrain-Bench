@@ -1,0 +1,21 @@
+{
+  "old_metadata_sha256": "b7669ad85405bd6a52713daffaecf9491c5af172be14bf8f82e82ce9e2a70b42",
+  "updated_metadata_sha256": "7841bded9f380d546336c412a774f376a0dce6e6dbf3e96b0ebc7895a9793ed2",
+  "changed_top_level_fields": [
+    "description",
+    "distribution",
+    "recordSet",
+    "rai:dataLimitations",
+    "responsibleAI"
+  ],
+  "distribution_files": 15,
+  "inline_file_records": 11,
+  "train_waveforms": 1034970,
+  "validation_waveforms": 114997,
+  "citeAs_preserved": "SynECG-Pub contributors (2026). SimECG-N [Data set]. OSF. https://osf.io/wx72f/",
+  "rai_hasSyntheticData_preserved": true,
+  "rai_changes": "Removed only the obsolete file-truncation limitation from both limitation lists.",
+  "validator_source_url": "https://huggingface.co/spaces/JoaquinVanschoren/croissant-checker",
+  "validator_commit": "5a09c4a7740e8e42f982d35217a5310d89d8566c",
+  "validator_source_sha256": "74b7c119b38fbc10b61472ecdc1cc636c9b0f62124ee133ffc2b81f4aebd6bd9"
+}

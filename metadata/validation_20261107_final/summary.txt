@@ -1,0 +1,26 @@
+Croissant final update and validation: COMPLETE
+Repository: seitalab/SynECG-Pub
+Metadata: metadata/simecg_n_croissant.json
+Metadata SHA-256: 7841bded9f380d546336c412a774f376a0dce6e6dbf3e96b0ebc7895a9793ed2
+
+Validation: JSON PASS; Croissant Core and license PASS; required RAI PASS.
+Official NeurIPS-designated checker functions were executed locally without modification.
+Checker commit: 5a09c4a7740e8e42f982d35217a5310d89d8566c
+Checker URL: https://huggingface.co/spaces/JoaquinVanschoren/croissant-checker
+mlcroissant: 1.1.1
+All 11 file-inventory records generated successfully.
+Train: 10 shards, 1,034,970 waveforms. Validation: 1 file, 114,997 waveforms.
+All 15 public file URLs resolve without login and match the confirmed byte sizes and SHA-256 values.
+URL checks fetched one byte per public file (15 bytes total); no full waveform downloads.
+
+Changes: replaced obsolete waveform/config URLs; expanded distribution to the 15 published files;
+added verified waveform counts to the 11 file-inventory records; updated shape/dtype descriptions;
+removed obsolete truncation/unpublished-replacement statements.
+Preserved: CC BY 4.0, existing citeAs, hasSyntheticData, generation provenance, seed, use cases and other RAI content.
+Warnings: none. Unresolved issues: none.
+Validation did not change OSF, run experiments, migrate repositories, or update OpenReview.
+
+Evidence: validation_results.json, official_validation_report.txt, public_url_validation.json,
+confirmed_osf_inventory.json, validated_inventory_records.json, changes.json.
+The official checker source is available at the URL and pinned commit above.
+The checker source hash is recorded in validation_results.json; dependency versions are in requirements.lock.txt.

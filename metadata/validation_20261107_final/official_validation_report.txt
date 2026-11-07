@@ -1,0 +1,480 @@
+# CROISSANT VALIDATION REPORT
+================================================================================
+## VALIDATION RESULTS
+--------------------------------------------------------------------------------
+Starting validation for file: simecg_n_croissant.json
+### JSON
+✓
+The file is valid JSON.
+### Croissant Core and license
+✓
+The dataset passes Croissant validation.
+### Required RAI fields
+✓
+All required Responsible AI metadata fields are present.
+### Record generation (file inventory)
+✓
+Record set 'simecg_n_file_records' passed validation.
+### All 11 inventory records and counts
+✓
+Train: 1,034,970; validation: 114,997. All generated file-inventory records match the JSON.
+## JSON-LD REFERENCE
+================================================================================
+```json
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform",
+    "@base": "cr_base_iri/"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "SimECG-N",
+  "description": "SimECG-N is a synthetic 1-D ECG corpus generated in this repository with a physiologically inspired simulator. The dataset contains only signal arrays (single-lead, 10-second windows) and no identifiable patient-derived metadata. The public corpus contains 1,034,970 training waveforms in ten files and 114,997 validation waveforms in one file. Each file is a Python pickle (protocol 4) containing a float64 NumPy array with 5,000 samples per waveform at 500 Hz. The archive also provides the generation-configuration snapshot, manifest.json, SHA256SUMS, and README.md. Generation uses seed 7; train shards preserve the original row order.",
+  "version": "1.0.0",
+  "datePublished": "2026-05-07",
+  "citeAs": "SynECG-Pub contributors (2026). SimECG-N [Data set]. OSF. https://osf.io/wx72f/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://osf.io/wx72f/",
+  "keywords": [
+    "ECG",
+    "synthetic",
+    "cardiology",
+    "time-series",
+    "pretraining"
+  ],
+  "dateCreated": "2026-05-07",
+  "distribution": [
+    {
+      "@id": "simecg_n_train_01",
+      "@type": "cr:FileObject",
+      "name": "train_01.pkl",
+      "description": "Train shard 1 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee26373faf553aae2c1f4/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "3805e90beef18aa0c0af13df15350fb3",
+      "sha256": "b8aeca652c77ff288cea74f3778c6261933525c0999fe5e33684a562682af0b7"
+    },
+    {
+      "@id": "simecg_n_train_02",
+      "@type": "cr:FileObject",
+      "name": "train_02.pkl",
+      "description": "Train shard 2 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee38c962579bc9aa9d9da/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "2d0ade2116eb5ae931b718fedeb40f54",
+      "sha256": "be619e8a7bf0ebf936af8f339cacabb36de3b16926c2d45cba1841b7d252154d"
+    },
+    {
+      "@id": "simecg_n_train_03",
+      "@type": "cr:FileObject",
+      "name": "train_03.pkl",
+      "description": "Train shard 3 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee4acc367919709ca340e/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "5d8d5bdbccde70cd719c35783ddbb14c",
+      "sha256": "e5c2d89bf5f2bdae7157239936d08a3d2c2bfc3ab7781dfbdce06c8f1bf16d66"
+    },
+    {
+      "@id": "simecg_n_train_04",
+      "@type": "cr:FileObject",
+      "name": "train_04.pkl",
+      "description": "Train shard 4 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee5e108597e3c10a9d9fd/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "d324a46b442b057e9527d9282189ade7",
+      "sha256": "2d337c807d78215faf2032b421f86d4db4c18aecc0f332affdf3010f35f8c334"
+    },
+    {
+      "@id": "simecg_n_train_05",
+      "@type": "cr:FileObject",
+      "name": "train_05.pkl",
+      "description": "Train shard 5 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee6f97d3d998a38a9da42/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "0dad7c04fc7f69078a1dd8d4f18ba522",
+      "sha256": "22bdc11934a506ab656ad8c6fa2dfa4abb566af5452076679cfb49e128d07cab"
+    },
+    {
+      "@id": "simecg_n_train_06",
+      "@type": "cr:FileObject",
+      "name": "train_06.pkl",
+      "description": "Train shard 6 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee817ee3252303eca33d9/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "d3e3538b32547a64bd70d47fdb94580e",
+      "sha256": "200e2fea2fe191de8ccd38d8a05749830d5beac3300d4b432404caa3e4a59c92"
+    },
+    {
+      "@id": "simecg_n_train_07",
+      "@type": "cr:FileObject",
+      "name": "train_07.pkl",
+      "description": "Train shard 7 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeee938bc77319ddeca3440/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "cfbe132ce5fe955bc5c6aa087b178bad",
+      "sha256": "74f0b854271b1c8d095ba8feb6c54670dc931b4cfe12879780a6b634001b20ed"
+    },
+    {
+      "@id": "simecg_n_train_08",
+      "@type": "cr:FileObject",
+      "name": "train_08.pkl",
+      "description": "Train shard 8 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeeea5aa747eb7aede2c194/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "dac84143e94931449936ad88f7bfadd0",
+      "sha256": "f2c16a60db414820c38cc75406ccfb4530dc21a3fb2b0198a2d87f760f368da2"
+    },
+    {
+      "@id": "simecg_n_train_09",
+      "@type": "cr:FileObject",
+      "name": "train_09.pkl",
+      "description": "Train shard 9 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeeeb7a26b3a8fd3ea9da30/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "cb3ab0a63e529e7b825fa271bba462e8",
+      "sha256": "fbe7fc8f141e74368da71c69ef0690773c954e2bfe7b564170ba1832f05dfbfd"
+    },
+    {
+      "@id": "simecg_n_train_10",
+      "@type": "cr:FileObject",
+      "name": "train_10.pkl",
+      "description": "Train shard 10 of 10, seed 7. 103,497 waveforms; NumPy ndarray shape (103497, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeeec9f683d5cb62fca33ea/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4139880165 B",
+      "md5": "811f6cc42b6283c59dbe9e0ebce2e5c8",
+      "sha256": "b34ce3695c6411184761e2bce3aeadedad0463673a4fc0599aec77df72dfbe9e"
+    },
+    {
+      "@id": "simecg_n_val_split",
+      "@type": "cr:FileObject",
+      "name": "validation.pkl",
+      "description": "Validation split, seed 7. 114,997 waveforms; NumPy ndarray shape (114997, 5000), dtype float64, pickle protocol 4.",
+      "contentUrl": "https://osf.io/download/6aeeedddd3aa8d1affa9db69/",
+      "encodingFormat": "application/x-pickle",
+      "contentSize": "4599880169 B",
+      "md5": "a88d3064649a8b768370a0d28b8a6028",
+      "sha256": "90554a153b5514c46588f4cdbc2800bf3a34d5af8747d2463d4d8937a640d3f8"
+    },
+    {
+      "@id": "simecg_n_generation_config",
+      "@type": "cr:FileObject",
+      "name": "generation_config_seed0007.txt",
+      "description": "Published generation-parameter snapshot for seed 7.",
+      "contentUrl": "https://osf.io/download/6aeeede126b3a8fd3ea9da6b/",
+      "encodingFormat": "text/plain",
+      "contentSize": "3135 B",
+      "md5": "787ac1a812843b7a820117cd82b5c71d",
+      "sha256": "cb31fd8140cbc99a61310b00a3fa37c512f8fb94c0e46ed64245b1ccdf21dbf4"
+    },
+    {
+      "@id": "simecg_n_manifest",
+      "@type": "cr:FileObject",
+      "name": "manifest.json",
+      "description": "Publication manifest with waveform counts, shapes, original row ranges, sizes, and checksums.",
+      "contentUrl": "https://osf.io/download/6aeee140ca873f13b0ca346f/",
+      "encodingFormat": "application/json",
+      "contentSize": "7586 B",
+      "md5": "ed3a8a507555b63315a2d6d5edc1aaa0",
+      "sha256": "4f711434286e2ae20d102c541cf800f238c34a6590c4ad664d856a6d2a56a3b0"
+    },
+    {
+      "@id": "simecg_n_sha256sums",
+      "@type": "cr:FileObject",
+      "name": "SHA256SUMS",
+      "description": "SHA-256 checksums for the waveform files and generation-configuration snapshot.",
+      "contentUrl": "https://osf.io/download/6aeeede6d3aa8d1affa9db6e/",
+      "encodingFormat": "text/plain",
+      "contentSize": "968 B",
+      "md5": "f8d85263d410c9202972e8c93d374323",
+      "sha256": "5a56ef1d511c9808452c768c97e8dd45d82a634039c944169bea16239bbaac58"
+    },
+    {
+      "@id": "simecg_n_readme",
+      "@type": "cr:FileObject",
+      "name": "README.md",
+      "description": "Dataset layout, array format, row order, generation provenance, and CC BY 4.0 attribution.",
+      "contentUrl": "https://osf.io/download/6aeeedebce25a757f9e2c28c/",
+      "encodingFormat": "text/markdown",
+      "contentSize": "1270 B",
+      "md5": "11cc2716c527b5b1b3329cd330e024da",
+      "sha256": "e5da332e75592692dd64687b1bd7deafaf6a304518ddcbc70977da05d5df427e"
+    }
+  ],
+  "recordSet": [
+    {
+      "@id": "simecg_n_file_records",
+      "@type": "cr:RecordSet",
+      "name": "simecg_n_file_records",
+      "description": "One metadata record per published waveform file, stored inline. The inventory covers ten training shards and one validation file, with the waveform count for each file. Each pickle contains a float64 array of shape (record_count, 5000).",
+      "field": [
+        {
+          "@id": "simecg_n_file_records/file_path",
+          "@type": "cr:Field",
+          "name": "file_path",
+          "description": "Public download URL of the waveform file.",
+          "dataType": "sc:Text"
+        },
+        {
+          "@id": "simecg_n_file_records/subset",
+          "@type": "cr:Field",
+          "name": "subset",
+          "description": "Train or validation split of the synthetic corpus.",
+          "dataType": "sc:Text"
+        },
+        {
+          "@id": "simecg_n_file_records/seed",
+          "@type": "cr:Field",
+          "name": "seed",
+          "description": "Random seed used for synthetic generation.",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@id": "simecg_n_file_records/sampling_rate_hz",
+          "@type": "cr:Field",
+          "name": "sampling_rate_hz",
+          "description": "Sampling frequency of the waveform arrays.",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@id": "simecg_n_file_records/duration_sec",
+          "@type": "cr:Field",
+          "name": "duration_sec",
+          "description": "Waveform duration in seconds.",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@id": "simecg_n_file_records/n_leads",
+          "@type": "cr:Field",
+          "name": "n_leads",
+          "description": "Number of signal channels per waveform.",
+          "dataType": "sc:Integer"
+        },
+        {
+          "@id": "simecg_n_file_records/record_count",
+          "@type": "cr:Field",
+          "name": "record_count",
+          "description": "Number of waveforms in this file, verified against the public file and publication manifest.",
+          "dataType": "sc:Integer"
+        }
+      ],
+      "data": [
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee26373faf553aae2c1f4/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee38c962579bc9aa9d9da/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee4acc367919709ca340e/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee5e108597e3c10a9d9fd/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee6f97d3d998a38a9da42/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee817ee3252303eca33d9/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeee938bc77319ddeca3440/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeeea5aa747eb7aede2c194/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeeeb7a26b3a8fd3ea9da30/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeeec9f683d5cb62fca33ea/",
+          "simecg_n_file_records/subset": "train",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 103497
+        },
+        {
+          "simecg_n_file_records/file_path": "https://osf.io/download/6aeeedddd3aa8d1affa9db69/",
+          "simecg_n_file_records/subset": "validation",
+          "simecg_n_file_records/seed": 7,
+          "simecg_n_file_records/sampling_rate_hz": 500,
+          "simecg_n_file_records/duration_sec": 10,
+          "simecg_n_file_records/n_leads": 1,
+          "simecg_n_file_records/record_count": 114997
+        }
+      ]
+    }
+  ],
+  "rai:dataCollection": "Synthetic ECG waveform archive for non-clinical research.",
+  "rai:dataUseCases": [
+    "Pretraining and benchmarking ECG SSL models.",
+    "Method comparison for generative ECG signal pipelines."
+  ],
+  "rai:dataLimitations": [
+    "Synthetic signals are generated from parametric priors and augmentations, not measured physiology.",
+    "Generator outputs may underrepresent rare morphologies and demographic subgroup differences.",
+    "Temporal dynamics may drift relative to specific hospital/device acquisition settings."
+  ],
+  "rai:dataBiases": [
+    "Potential over-representation of normal-to-mild-abnormal morphology in default settings.",
+    "Limited evaluation coverage for uncommon rhythm patterns and artifact-heavy recordings."
+  ],
+  "rai:personalSensitiveInformation": [
+    "false: synthetic data only"
+  ],
+  "rai:dataSocialImpact": "Supports safe synthetic-data experimentation and avoids redistributing raw ECG records.",
+  "rai:dataCollectionType": [
+    "one-row-per-file synthetic ECG archive"
+  ],
+  "rai:dataCollectionRawData": "No real ECG data are redistributed.",
+  "responsibleAI": {
+    "intendedUse": [
+      "Pretraining and benchmarking ECG SSL models.",
+      "Method comparison for generative ECG signal pipelines."
+    ],
+    "nonRecommendedUse": [
+      "Clinical decision support or diagnosis without independent validation.",
+      "Substitution for real raw ECG waveforms in regulated care settings."
+    ],
+    "knownLimitations": [
+      "Synthetic signals are generated from parametric priors and augmentations, not measured physiology.",
+      "Generator outputs may underrepresent rare morphologies and demographic subgroup differences.",
+      "Temporal dynamics may drift relative to specific hospital/device acquisition settings."
+    ],
+    "biases": [
+      "Potential over-representation of normal-to-mild-abnormal morphology in default settings.",
+      "Limited evaluation coverage for uncommon rhythm patterns and artifact-heavy recordings."
+    ],
+    "sensitiveInformation": {
+      "containsSensitiveInformation": false,
+      "containsPII": false,
+      "containsProtectedHealthInformation": false,
+      "deidentificationMethod": "None required: signals are fully synthetic and no subject metadata is stored."
+    },
+    "socialImpact": [
+      "Supports safe synthetic-data experimentation and avoids redistributing raw ECG records.",
+      "Not intended to alter clinical workflow directly; use strictly for non-clinical research."
+    ],
+    "provenance": [
+      "Generated by src/prep/SimECG-N/gen_ecg.py using repo-wide settings from config.yaml.",
+      "Parameter definitions are loaded from src/prep/SimECG-N/resources/*.yaml.",
+      "Amplitude perturbations, beat perturbations, and augmentation are controlled by NumPy RNG and seed."
+    ],
+    "reproducibility": [
+      "Re-run with the same config, seed, and syncfg for deterministic generation (subject to timeout behavior).",
+      "Keep generation-config snapshots together with experiment logs; public file URLs and checksums are listed in this metadata."
+    ]
+  },
+  "rai:hasSyntheticData": true
+}
+```

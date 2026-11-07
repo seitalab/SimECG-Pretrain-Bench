@@ -1,0 +1,265 @@
+{
+  "purpose": "Confirmed inputs for the next Croissant update; this file is not a Croissant document or validator result.",
+  "verified_at_utc": "2026-11-07T09:31:49.669948+00:00",
+  "url": "https://osf.io/wx72f/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "rai:hasSyntheticData": true,
+  "generator": "SimECG-N",
+  "generation_seed": 7,
+  "sampling_rate_hz": 500,
+  "duration_seconds": 10,
+  "n_leads": 1,
+  "format": "Python pickle protocol 4 containing NumPy ndarray",
+  "dtype": "float64",
+  "byte_order": "little-endian",
+  "columns_per_record": 5000,
+  "train": {
+    "file_count": 10,
+    "records_per_file": 103497,
+    "records_total": 1034970,
+    "shape_per_file": [
+      103497,
+      5000
+    ],
+    "bytes_per_file": 4139880165
+  },
+  "validation": {
+    "file_count": 1,
+    "records_total": 114997,
+    "shape": [
+      114997,
+      5000
+    ],
+    "bytes": 4599880169
+  },
+  "total_records": 1149967,
+  "waveform_file_count": 11,
+  "total_public_files": 15,
+  "waveform_bytes_total": 45998681819,
+  "all_public_file_bytes_total": 45998694778,
+  "files": [
+    {
+      "name": "train_01.pkl",
+      "path": "/simecg/train_01.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee26373faf553aae2c1f4",
+      "contentUrl": "https://osf.io/download/6aeee26373faf553aae2c1f4/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "b8aeca652c77ff288cea74f3778c6261933525c0999fe5e33684a562682af0b7",
+      "version": 1
+    },
+    {
+      "name": "train_02.pkl",
+      "path": "/simecg/train_02.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee38c962579bc9aa9d9da",
+      "contentUrl": "https://osf.io/download/6aeee38c962579bc9aa9d9da/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "be619e8a7bf0ebf936af8f339cacabb36de3b16926c2d45cba1841b7d252154d",
+      "version": 1
+    },
+    {
+      "name": "train_03.pkl",
+      "path": "/simecg/train_03.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee4acc367919709ca340e",
+      "contentUrl": "https://osf.io/download/6aeee4acc367919709ca340e/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "e5c2d89bf5f2bdae7157239936d08a3d2c2bfc3ab7781dfbdce06c8f1bf16d66",
+      "version": 1
+    },
+    {
+      "name": "train_04.pkl",
+      "path": "/simecg/train_04.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee5e108597e3c10a9d9fd",
+      "contentUrl": "https://osf.io/download/6aeee5e108597e3c10a9d9fd/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "2d337c807d78215faf2032b421f86d4db4c18aecc0f332affdf3010f35f8c334",
+      "version": 1
+    },
+    {
+      "name": "train_05.pkl",
+      "path": "/simecg/train_05.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee6f97d3d998a38a9da42",
+      "contentUrl": "https://osf.io/download/6aeee6f97d3d998a38a9da42/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "22bdc11934a506ab656ad8c6fa2dfa4abb566af5452076679cfb49e128d07cab",
+      "version": 1
+    },
+    {
+      "name": "train_06.pkl",
+      "path": "/simecg/train_06.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee817ee3252303eca33d9",
+      "contentUrl": "https://osf.io/download/6aeee817ee3252303eca33d9/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "200e2fea2fe191de8ccd38d8a05749830d5beac3300d4b432404caa3e4a59c92",
+      "version": 1
+    },
+    {
+      "name": "train_07.pkl",
+      "path": "/simecg/train_07.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee938bc77319ddeca3440",
+      "contentUrl": "https://osf.io/download/6aeee938bc77319ddeca3440/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "74f0b854271b1c8d095ba8feb6c54670dc931b4cfe12879780a6b634001b20ed",
+      "version": 1
+    },
+    {
+      "name": "train_08.pkl",
+      "path": "/simecg/train_08.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeea5aa747eb7aede2c194",
+      "contentUrl": "https://osf.io/download/6aeeea5aa747eb7aede2c194/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "f2c16a60db414820c38cc75406ccfb4530dc21a3fb2b0198a2d87f760f368da2",
+      "version": 1
+    },
+    {
+      "name": "train_09.pkl",
+      "path": "/simecg/train_09.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeeb7a26b3a8fd3ea9da30",
+      "contentUrl": "https://osf.io/download/6aeeeb7a26b3a8fd3ea9da30/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "fbe7fc8f141e74368da71c69ef0690773c954e2bfe7b564170ba1832f05dfbfd",
+      "version": 1
+    },
+    {
+      "name": "train_10.pkl",
+      "path": "/simecg/train_10.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeec9f683d5cb62fca33ea",
+      "contentUrl": "https://osf.io/download/6aeeec9f683d5cb62fca33ea/",
+      "bytes": 4139880165,
+      "records": 103497,
+      "shape": [
+        103497,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "b34ce3695c6411184761e2bce3aeadedad0463673a4fc0599aec77df72dfbe9e",
+      "version": 1
+    },
+    {
+      "name": "validation.pkl",
+      "path": "/simecg/validation.pkl",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeedddd3aa8d1affa9db69",
+      "contentUrl": "https://osf.io/download/6aeeedddd3aa8d1affa9db69/",
+      "bytes": 4599880169,
+      "records": 114997,
+      "shape": [
+        114997,
+        5000
+      ],
+      "dtype": "float64",
+      "sha256": "90554a153b5514c46588f4cdbc2800bf3a34d5af8747d2463d4d8937a640d3f8",
+      "version": 1
+    },
+    {
+      "name": "README.md",
+      "path": "/simecg/README.md",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeedebce25a757f9e2c28c",
+      "contentUrl": "https://osf.io/download/6aeeedebce25a757f9e2c28c/",
+      "bytes": 1270,
+      "records": null,
+      "shape": null,
+      "dtype": null,
+      "sha256": "e5da332e75592692dd64687b1bd7deafaf6a304518ddcbc70977da05d5df427e",
+      "version": 1
+    },
+    {
+      "name": "SHA256SUMS",
+      "path": "/simecg/SHA256SUMS",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeede6d3aa8d1affa9db6e",
+      "contentUrl": "https://osf.io/download/6aeeede6d3aa8d1affa9db6e/",
+      "bytes": 968,
+      "records": null,
+      "shape": null,
+      "dtype": null,
+      "sha256": "5a56ef1d511c9808452c768c97e8dd45d82a634039c944169bea16239bbaac58",
+      "version": 1
+    },
+    {
+      "name": "generation_config_seed0007.txt",
+      "path": "/simecg/generation_config_seed0007.txt",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeeede126b3a8fd3ea9da6b",
+      "contentUrl": "https://osf.io/download/6aeeede126b3a8fd3ea9da6b/",
+      "bytes": 3135,
+      "records": null,
+      "shape": null,
+      "dtype": null,
+      "sha256": "cb31fd8140cbc99a61310b00a3fa37c512f8fb94c0e46ed64245b1ccdf21dbf4",
+      "version": 1
+    },
+    {
+      "name": "manifest.json",
+      "path": "/simecg/manifest.json",
+      "url": "https://osf.io/wx72f/files/osfstorage/6aeee140ca873f13b0ca346f",
+      "contentUrl": "https://osf.io/download/6aeee140ca873f13b0ca346f/",
+      "bytes": 7586,
+      "records": null,
+      "shape": null,
+      "dtype": null,
+      "sha256": "4f711434286e2ae20d102c541cf800f238c34a6590c4ad664d856a6d2a56a3b0",
+      "version": 1
+    }
+  ],
+  "required_metadata_updates": [
+    "Replace old train/validation distribution URLs with the 10 train shards and validation.pkl URLs listed here.",
+    "Set the confirmed record counts, array shapes, dtype, byte sizes and SHA-256 values.",
+    "Update the generation-config URL; its content and SHA-256 are unchanged.",
+    "Remove obsolete descriptions of truncated pickles and unavailable usable record counts.",
+    "The manifest, README and SHA256SUMS are now publicly available at the listed URLs."
+  ],
+  "data_gate_status": "PASS: ready for final Croissant update and subsequent Core/RAI validation.",
+  "croissant_json_modified": false,
+  "croissant_validation_rerun": false
+}

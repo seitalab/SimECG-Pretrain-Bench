@@ -1,0 +1,101 @@
+[
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee26373faf553aae2c1f4/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee38c962579bc9aa9d9da/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee4acc367919709ca340e/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee5e108597e3c10a9d9fd/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee6f97d3d998a38a9da42/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee817ee3252303eca33d9/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeee938bc77319ddeca3440/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeeea5aa747eb7aede2c194/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeeeb7a26b3a8fd3ea9da30/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeeec9f683d5cb62fca33ea/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 103497,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "train"
+  },
+  {
+    "simecg_n_file_records/duration_sec": 10,
+    "simecg_n_file_records/file_path": "https://osf.io/download/6aeeedddd3aa8d1affa9db69/",
+    "simecg_n_file_records/n_leads": 1,
+    "simecg_n_file_records/record_count": 114997,
+    "simecg_n_file_records/sampling_rate_hz": 500,
+    "simecg_n_file_records/seed": 7,
+    "simecg_n_file_records/subset": "validation"
+  }
+]

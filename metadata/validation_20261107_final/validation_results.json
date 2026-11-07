@@ -1,0 +1,45 @@
+{
+  "checked_at_utc": "2026-11-07T09:43:28.966318+00:00",
+  "guidelines_url": "https://neurips.cc/Conferences/2026/EvaluationsDatasetsHosting",
+  "checker_url": "https://huggingface.co/spaces/JoaquinVanschoren/croissant-checker",
+  "checker_commit": "5a09c4a7740e8e42f982d35217a5310d89d8566c",
+  "checker_sha256": "74b7c119b38fbc10b61472ecdc1cc636c9b0f62124ee133ffc2b81f4aebd6bd9",
+  "mlcroissant_version": "1.1.1",
+  "metadata_sha256": "7841bded9f380d546336c412a774f376a0dce6e6dbf3e96b0ebc7895a9793ed2",
+  "validation_mode": "Current official checker functions executed locally, unmodified",
+  "results": [
+    {
+      "test": "JSON",
+      "passed": true,
+      "status": "pass",
+      "message": "The file is valid JSON."
+    },
+    {
+      "test": "Croissant Core and license",
+      "passed": true,
+      "status": "pass",
+      "message": "The dataset passes Croissant validation."
+    },
+    {
+      "test": "Required RAI fields",
+      "passed": true,
+      "status": "pass",
+      "message": "All required Responsible AI metadata fields are present."
+    },
+    {
+      "test": "Record generation (file inventory)",
+      "passed": true,
+      "status": "pass",
+      "message": "Record set 'simecg_n_file_records' passed validation."
+    },
+    {
+      "test": "All 11 inventory records and counts",
+      "passed": true,
+      "status": "pass",
+      "message": "Train: 1,034,970; validation: 114,997. All generated file-inventory records match the JSON."
+    }
+  ],
+  "warnings": [],
+  "scope": "Record generation validates 11 inline file-inventory rows, not waveform deserialization. Waveform readability and complete-file checksums were verified before this update. No waveform files are downloaded by this validation.",
+  "mandatory_validation_pass": true
+}
